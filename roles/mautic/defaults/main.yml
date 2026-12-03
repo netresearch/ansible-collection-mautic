@@ -29,7 +29,7 @@ mautic_network_backend: "{{ mautic_instance_name }}-net"
 mautic_network_frontend: "traefik_dev_network"
 
 # Mautic service container
-mautic_app_image_name: "ghcr.io/netresearch/mautic"
+mautic_app_image_name: "ghcr.io/lufox-digital/mautic"
 mautic_app_image_tag: "4.2-php7.4"
 mautic_app_storage_container: "/var/www/html"
 mautic_app_env:

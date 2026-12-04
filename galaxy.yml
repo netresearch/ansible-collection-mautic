@@ -15,10 +15,10 @@ tags:
   - docker
 dependencies:
   community.docker: '>=2.2'
-repository: https://github.com/netresearch/ansible-collection-mautic
-documentation: https://github.com/netresearch/ansible-collection-mautic
-homepage: https://github.com/netresearch/ansible-collection-mautic
-issues: https://github.com/netresearch/ansible-collection-mautic/issues
+repository: https://github.com/lufox-digital/ansible-collection-mautic
+documentation: https://github.com/lufox-digital/ansible-collection-mautic
+homepage: https://github.com/lufox-digital/ansible-collection-mautic
+issues: https://github.com/lufox-digital/ansible-collection-mautic/issues
 build_ignore:
   - .gitignore
   - .editorconfig
